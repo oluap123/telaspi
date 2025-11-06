@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuários</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Sempre Juntos</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="listagem_produto.html">Lista de Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="listagem_usuario.html">Lista de Usuários</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="d-flex justify-content-between">
+        <h2>Usuários</h2>
+        <a href="cadastro_usuario.html" class="btn btn-dark">Cadastrar Novo Usuário</a>
+    </div>
+    
+    <table class="table table-striped mt-4">
+        <thead>
+            <tr>
+                <th scope="col">Nome do Usuário</th>
+                <th scope="col">E-mail</th>
+                <th scope="col">Ação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Maria Silva</td>
+                <td>maria.silva@gmail.com</td>
+                <td><a href="#" class="btn btn-outline-success">Ver mais</a></td>
+            </tr>
+            <tr>
+                <td>João Pereira</td>
+                <td>joao.pereira@yahoo.com.br</td>
+                <td><a href="#" class="btn btn-outline-success">Ver mais</a></td>
+            </tr>
+            <tr>
+                <td>Ana Costa</td>
+                <td>ana.costa@outlook.com</td>
+                <td><a href="#" class="btn btn-outline-success">Ver mais</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
